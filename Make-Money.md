@@ -3,7 +3,7 @@ You can sell the modules that you have created on several PHP Software sales pro
 Start by publishing the module that has been created by running the command below.
 
 ```bash
-$ php artisan module:publish Blog
+php artisan module:publish Blog
 ```
 > **Note:** before publishing a module, you should first delete the `node_modules` folder if it exists.
 

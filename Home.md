@@ -8,10 +8,10 @@ $ composer require ladmin/engine
 
 Follow the installation
 ```
-$ php artisan ladmin:install
+php artisan ladmin:install
 ```
 
 Run migrate and seed, to install ladmin database tables
 ```bash
-$ php artisan migrate --seed
+php artisan migrate --seed
 ```

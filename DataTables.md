@@ -1,6 +1,6 @@
 See an example below to create a new datatable.
 ```bash
-$ php artisan module:make-datatable ArticleDatatables --module=Blog
+php artisan module:make-datatable ArticleDatatables --module=Blog
 ```
 
 **Ladmin Pakcage** use [Laravel DataTables](https://yajrabox.com/docs/laravel-datatables/master) package from [**Yajra**](https://yajrabox.com/) for further information [click here &rarr;](https://yajrabox.com/docs/laravel-datatables/master)
