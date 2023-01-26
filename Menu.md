@@ -44,8 +44,8 @@ Register in the `Modules\Blog\Menus\PostMenu` class, see the example below.
 
 namespace Modules\Blog\Menus;
 
-use Hexters\Ladmin\Menus\Gate;
-use Hexters\Ladmin\Supports\BaseMenu;
+use Ladmin\Engine\Menus\Gate;
+use Ladmin\Engine\Supports\BaseMenu;
 
 use Modules\Blog\Menus\CommentMenu;
 use Modules\Blog\Menus\ArticleMenu;
@@ -223,7 +223,7 @@ In addition to the gate you also have to specify permissions for each event and 
 /**
  * Other gates
  *
- * @return Array(Hexters\Ladmin\Menus\Gate)
+ * @return Array(Ladmin\Engine\Menus\Gate)
  */
 protected function gates()
 {
@@ -298,7 +298,7 @@ Ladmin.addMenuBadge('menu-account', 4)
 
 # Menu Divider
 
-You can give a separator on the sidebar menu by implementing the `\Hexters\Ladmin\Contracts\MenuDivider` interface, to your menu class, for example I have a menu with the name `BlogDivider` class. see example below.
+You can give a separator on the sidebar menu by implementing the `\Ladmin\Engine\Contracts\MenuDivider` interface, to your menu class, for example I have a menu with the name `BlogDivider` class. see example below.
 
 ### Divider Line
 
@@ -311,7 +311,7 @@ To create a border in the form of a line, you just simply make the name `null` o
 
 . . .
 
-use Hexters\Ladmin\Contracts\MenuDivider;
+use Ladmin\Engine\Contracts\MenuDivider;
 
 class BlogDivider extends BaseMenu implements MenuDivider
 {
@@ -342,7 +342,7 @@ Otherwise if you want to create a menu delimiter with a title, fill in the prope
 
 . . .
 
-use Hexters\Ladmin\Contracts\MenuDivider;
+use Ladmin\Engine\Contracts\MenuDivider;
 
 class BlogDivider extends BaseMenu implements MenuDivider
 {

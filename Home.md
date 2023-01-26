@@ -6,19 +6,14 @@ Follow the steps below to get started faster! Add the repository by running the 
 $ composer require hexters/ladmin
 ```
 
-Follow the installation with the `--with-admin-table` option.
+Follow the installation
 ```
-$ php artisan ladmin:install --with-admin-table
+$ php artisan ladmin:install
 ```
 
 Run migrate and seed, to install ladmin database tables
 ```bash
 $ php artisan migrate --seed
-```
-
-And run seeder ladmin module, to assign role and permission to existing user.
-```bash
-$ php artisan module:seed Ladmin
 ```
 
 Installation is complete, please access `http://localhost:8000/administrator`
@@ -29,10 +24,10 @@ Installation is complete, please access `http://localhost:8000/administrator`
 
 If you want to use the `App\Models\User` model class as a login account, then follow the steps below.
 
-Use `\Hexters\Ladmin\LadminAccount` into model `\App\Modules\User` see the example.
+Use `\Ladmin\Engine\LadminAccount` into model `\App\Modules\User` see the example.
 ```php
 . . .
-use Hexters\Ladmin\LadminAccount;
+use Ladmin\Engine\LadminAccount;
 
 class User extends Authenticatable {
 

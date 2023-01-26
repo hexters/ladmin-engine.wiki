@@ -14,7 +14,7 @@ Create query builder at `__construct` in `\Modules\Blog\Datatables\ArticleDatata
 
 namespace Modules\Blog\Datatables;
 
-use Hexters\Ladmin\Supports\Datatables;
+use Ladmin\Engine\Supports\Datatables;
 use Illuminate\Support\Facades\Blade;
 
 use Modules\Blog\Models\Article;

@@ -103,7 +103,7 @@ If you use uuid in this project, you can use the provided trait, please add it t
 . . .
 
 use Illuminate\Database\Eloquent\Model;
-use Hexters\Ladmin\UuidGenerator;
+use Ladmin\Engine\UuidGenerator;
 
 . . . 
 

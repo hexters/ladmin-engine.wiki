@@ -123,7 +123,7 @@ If you need to display other data such as images, and other information, you can
 /**
  * Custom list view
  *
- * @param \Hexters\Ladmin\Models\LadminGroupSearch $data
+ * @param \Ladmin\Engine\Models\LadminGroupSearch $data
  * @return \Illuminate\Support\Facades\Blade
  */
 public function view($data)
