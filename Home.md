@@ -16,11 +16,6 @@ Run migrate and seed, to install ladmin database tables
 php artisan migrate --seed
 ```
 
-Create Datatables
-```
-php artisan module:make-datatable ArticleDatatables --module=Blog
-```
-
 Create Menu
 ```
 php artisan module:make-menu PostMenu --module=Blog
